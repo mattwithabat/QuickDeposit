@@ -1,0 +1,17 @@
+name: QuickDeposit
+version: ${project.version}
+main: com.mattwithabat.quickdeposit.QuickDeposit
+api-version: 1.20
+author: mattwithabat
+description: Right-click chests with item in hand to auto-deposit
+
+commands:
+  quickdeposit:
+    description: Toggle quick deposit
+    usage: /quickdeposit
+    aliases: [qd]
+
+permissions:
+  quickdeposit.use:
+    description: Allow using quick deposit
+    default: true
